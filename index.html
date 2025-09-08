@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priya's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/yourkit.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="splash">
+        <div class="splash-content">
+            <img src="images/pic1.jpg" alt="Priya's Photo" class="splash-img" />
+            <h1 class="splash-text">Priya</h1>
+        </div>
+    </div>
+
+    <div class="background-blobs">
+        <span class="blob blob1"></span>
+        <span class="blob blob2"></span>
+        <span class="blob blob3"></span>
+    </div>
+
+    <header id="hero">
+        <nav>
+            <div class="nav-container">
+                <div class="nav-toggle" onclick="toggleNav()">☰</div>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#techradar">Techradar</a></li>
+                    <li><a href="#workflow">Workflow</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#timeline">Timeline</a></li>
+                    <li><a href="#awards">Awards</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#github">GitHub</a></li>
+                    <li><a href="#kaggle">Kaggle</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="hero-content">
+            <h2>Hi, I'm Priya Ranjan Singh</h2>
+            <p class="typing"></p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Work</a>
+                <a href="resume.pdf" download class="btn glow-btn">Download Resume</a>
+            </div>
+        </section>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="images/pic2.jpg" alt="Priya's Photo" class="profile-img" />
+            <div class="about-text">
+                <p>
+                    I'm Priya, a motivated B.Tech CSE student with a passion for Machine Learning and Full-Stack Development. I thrive on applying theoretical knowledge to solve real-world problems and am constantly learning new technologies. My strong soft skills in communication, teamwork, and leadership, combined with a knack for problem-solving, enable me to contribute effectively to innovative projects. I am dedicated to creating impactful solutions and am always eager to take on new challenges.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="workflow-slider">
+                <div class="skill">Python</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">C++</div>
+                <div class="skill">HTML/CSS</div>
+                <div class="skill">React.js</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Express.js</div>
+                <div class="skill">MongoDB</div>
+                <div class="skill">Machine Learning</div>
+                <div class="skill">Deep Learning</div>
+                <div class="skill">TensorFlow/Keras</div>
+                <div class="skill">Scikit-learn</div>
+                <div class="skill">Pandas</div>
+                <div class="skill">Git/GitHub</div>
+                <div class="skill">NLP</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="techradar">
+        <h2>Tech Stack Radar</h2>
+        <canvas id="radarChart" width="400" height="400"></canvas>
+    </section>
+
+    <section id="workflow">
+        <h2>🧑‍💼 My Workflow</h2>
+        <div class="workflow-slider">
+            <div class="workflow-step">
+                <i class="fas fa-search"></i>
+                <h3>1. Research</h3>
+                <p>I begin by thoroughly understanding the problem, identifying the core requirements, and exploring relevant technologies and datasets.</p>
+            </div>
+            <div class="workflow-step">
+                <i class="fas fa-project-diagram"></i>
+                <h3>2. Design</h3>
+                <p>I design the system architecture, plan the data flow, and select the appropriate tools and frameworks (e.g., MERN stack, TensorFlow) to build a robust solution.</p>
+            </div>
+            <div class="workflow-step">
+                <i class="fas fa-code"></i>
+                <h3>3. Build</h3>
+                <p>I write clean, modular, and efficient code, implementing both backend logic with Node.js and frontend components with React.js, while using Git for version control.</p>
+            </div>
+            <div class="workflow-step">
+                <i class="fas fa-vial"></i>
+                <h3>4. Test</h3>
+                <p>I perform rigorous testing on all models and application components to ensure high accuracy, performance, and stability, addressing all edge cases.</p>
+            </div>
+            <div class="workflow-step">
+                <i class="fas fa-rocket"></i>
+                <h3>5. Deploy</h3>
+                <p>I deploy applications on cloud platforms like AWS and Netlify, monitor performance, collect user feedback, and continuously iterate to improve the final product.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="workflow-slider">
+                <div class="project-card" onclick="openModal('finguard')">
+                    <h3>FinGuard – Financial Literacy App</h3>
+                    <p>A mobile app with gamified learning and a chatbot to teach financial literacy, built with React Native and Node.js.</p>
+                </div>
+                <div class="project-card" onclick="openModal('pneumonia')">
+                    <h3>Pneumonia Detection using Image Classification</h3>
+                    <p>A deep learning model using CNN to accurately detect pneumonia from chest X-ray images.</p>
+                </div>
+                <div class="project-card" onclick="openModal('ums')">
+                    <h3>University Management System</h3>
+                    <p>A cloud-hosted full-stack UMS with ML-based attendance prediction and JWT authentication.</p>
+                </div>
+                <div class="project-card" onclick="openModal('movie-price')">
+                    <h3>Movie Recommendation & Flight Price Prediction</h3>
+                    <p>ML models for movie suggestions and flight fare forecasting, with a user-friendly GUI.</p>
+                </div>
+                <div class="project-card" onclick="openModal('car-price')">
+                    <h3>Car Price Prediction Model</h3>
+                    <p>An ML model to estimate used car prices with a real-time, interactive GUI built using Tkinter.</p>
+                </div>
+                <div class="project-card" onclick="openModal('sentiment')">
+                    <h3>Sentiment Analysis using NLP</h3>
+                    <p>A classifier that determines the sentiment of social media text and reviews using NLP methods.</p>
+                </div>
+                <div class="project-card" onclick="openModal('eshopping')">
+                    <h3>E-Shopping Full-Stack Web Application</h3>
+                    <p>A complete MERN stack e-commerce platform with all essential features like cart, user auth, and admin panel.</p>
+                </div>
+                <div class="project-card" onclick="openModal('face-rec')">
+                    <h3>Face Recognition System</h3>
+                    <p>A real-time face recognition system for identity verification using CNN and OpenCV.</p>
+                </div>
+                <div class="project-card" onclick="openModal('disease')">
+                    <h3>Disease Diagnosis using Predictive Analytics</h3>
+                    <p>A health prediction system to assist in early diagnosis of multiple diseases using classification models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline">
+        <h2>My Journey</h2>
+        <div class="timeline-scroll">
+            <ul class="timeline">
+                <li class="timeline-item"><strong>2022</strong>: Began B.Tech in Computer Science and Engineering at I.K. Gujral Punjab Technical University (IKGPTU).</li>
+                <li class="timeline-item"><strong>2022</strong>: Started my journey into full-stack development with MERN stack and web technologies.</li>
+                <li class="timeline-item"><strong>2023</strong>: Began leading as Tech Head for GeeksforGeeks, IKGPTU, organizing coding events and mentoring peers.</li>
+                <li class="timeline-item"><strong>2023</strong>: Developed a University Management System (Minor Project), integrating ML for attendance prediction.</li>
+                <li class="timeline-item"><strong>2024</strong>: Completed 1-month Industrial Training in Machine Learning with Python at NIELET Ranchi.</li>
+                <li class="timeline-item"><strong>2024</strong>: Built and deployed several ML projects, including a Car Price Prediction model and a Sentiment Analysis system.</li>
+                <li class="timeline-item"><strong>2025</strong>: Actively participated in the PSB Hackathon 2025, contributing to a financial literacy mobile app.</li>
+                <li class="timeline-item"><strong>2025</strong>: Launched the FinGuard mobile application, a major project combining ML and full-stack development.</li>
+                <li class="timeline-item"><strong>2026</strong>: Currently focusing on advanced deep learning topics and preparing for final-year placement, with a CGPA of 9.36.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="awards">
+        <h2>Awards, Certifications & Achievements</h2>
+        <div class="timeline-scroll">
+            <ul class="award-list">
+                <li>✨ PSB Hackathon 2025 Participant – Contributed to the winning financial literacy mobile app.</li>
+                <li>🎓 Certified in Machine Learning with Python by NIELET Ranchi (2024)</li>
+                <li>🏅 Multiple University-Level Prizes in Cycling and Basketball.</li>
+                <li>🎤 Active Participant in Interschool Debates and Extempore Competitions.</li>
+                <li>🏆 Certified in Full-Stack Web Development from IKGPTU Kapurthala.</li>
+                <li>💃 Classical Dancer, participated in university-level dance competitions.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="work-experience">
+        <h2>Work & Volunteer Experience</h2>
+        <div class="timeline-scroll">
+            <ul class="award-list">
+                <li>🖥️ Tech Head – GeeksforGeeks, IKGPTU: Led technical initiatives, organized workshops, and mentored peers.</li>
+                <li>📝 President – Editorial Club, IKGPTU: Managed content creation and editorial reviews for the university.</li>
+                <li>📖 Coaching Tutor (Self-Employed): Provided personalized tutoring for 4 years to school and college students.</li>
+                <li>🤝 Volunteered at the Universal Human Values Workshop, promoting ethics and social responsibility.</li>
+            </ul>
+        </div>
+    </section>
+    
+    <section id="blog">
+        <h2>My Blog</h2>
+        <div class="blog-grid">
+            <div class="workflow-slider">
+                <div class="blog-card">
+                    <h3>My Journey to a 9.36 CGPA and Beyond</h3>
+                    <p>A deep dive into my academic journey, relevant coursework, and how I maintain a high CGPA.</p>
+                    <a href="priya.html" target="_blank">Read More →</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Building FinGuard: My Financial Literacy App Journey</h3>
+                    <p>Behind the scenes of creating a mobile app with React Native and an integrated ML model.</p>
+                    <a href="priya.html" target="_blank">Read More →</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Pneumonia Detection with CNN: A Step-by-Step Guide</h3>
+                    <p>How I built a highly accurate deep learning model to detect pneumonia from chest X-rays.</p>
+                    <a href="priya.html" target="_blank">Read More →</a>
+                </div>
+                <div class="blog-card">
+                    <h3>Full-Stack vs. Machine Learning: Finding My Path</h3>
+                    <p>Exploring the pros and cons of both fields and why I chose to integrate them in my projects.</p>
+                    <a href="priya.html" target="_blank">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="github">
+        <h2>GitHub Stats</h2>
+        <img src="https://github-readme-stats.vercel.app/api?username=priyasinghranjan&show_icons=true&theme=dark" alt="Priya's GitHub Stats">
+    </section>
+
+    <section id="contributions">
+        <h2>My GitHub Contributions</h2>
+        <div id="github-calendar"></div>
+    </section>
+
+    <section id="kaggle">
+        <h2>My Kaggle Work</h2>
+        <div class="kaggle-cards">
+            <div class="workflow-slider">
+                <div class="kaggle-card" onclick="openKaggleModal('pneumonia')">
+                    <h3>Pneumonia Detection Dataset</h3>
+                    <p>My work on preparing and analyzing the chest X-ray dataset for pneumonia detection.</p>
+                </div>
+                <div class="kaggle-card" onclick="openKaggleModal('car-price')">
+                    <h3>Car Price Prediction Notebook</h3>
+                    <p>A detailed notebook on how I built a car price prediction model using Scikit-learn.</p>
+                </div>
+                <div class="kaggle-card" onclick="openKaggleModal('sentiment')">
+                    <h3>Sentiment Analysis with NLP</h3>
+                    <p>My notebook and dataset for a sentiment analysis project using NLP techniques.</p>
+                </div>
+            </div>
+        </div>
+        <div class="kaggle-profile">
+            <a href="https://www.kaggle.com/priyasingh" target="_blank">
+                <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
+            </a>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>If you'd like to collaborate, hire, or simply want to say hi — feel free to reach out!</p>
+        <form action="https://formspree.io/f/mrbkwgnk" method="POST" id="contact-form">
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+            <button type="submit" class="btn glow-btn">Send Message</button>
+            <p id="form-status" class="form-status"></p>
+        </form>
+
+        <div class="contact-links">
+            <p>Also connect with me on:</p>
+            <a href="mailto:priyasinghranjan73@gmail.com" target="_blank">📧 Email</a> |
+            <a href="https://www.linkedin.com/in/priyasinghranjan" target="_blank">🔗 LinkedIn</a> |
+            <a href="https://github.com/priyasinghranjan" target="_blank">🐙 GitHub</a> |
+            <a href="https://www.kaggle.com/priyasingh" target="_blank">📊 Kaggle</a>
+        </div>
+    </section>
+
+    <section id="qr-contact">
+        <h2>Scan to Save Contact</h2>
+        <div class="qr-box">
+            <img src="images/Priya Ranjan Singh.png" alt="QR Contact Card for Priya" />
+            <p>Scan with your phone to save my contact instantly!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Priya | All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        var typed = new Typed(".typing", {
+            strings: ["Full-Stack Developer",
+                "Machine Learning Enthusiast",
+                "App Developer",
+                "Tech Lead & Mentor",
+                "Innovative Problem Solver",
+                "Passionate Tech Blogger",
+                "Dedicated Tutor",
+                "Data-Centric Creator"
+            ],
+            typeSpeed: 100,
+            backSpeed: 50,
+            loop: true
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.2/dist/vanilla-tilt.min.js"></script>
+    <script>
+        VanillaTilt.init(document.querySelectorAll(".project-card, .skill"), {
+            max: 15,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.2,
+            scale: 1.05,
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('radarChart').getContext('2d');
+        const radarChart = new Chart(ctx, {
+            type: 'radar',
+            data: {
+                labels: ['Python', 'Machine Learning', 'Full-Stack', 'React.js', 'Node.js', 'MongoDB', 'JavaScript', 'Data Viz', 'C++', 'DSA', 'NLP'],
+                datasets: [{
+                    label: 'Proficiency',
+                    data: [90, 85, 95, 90, 85, 80, 85, 80, 80, 85, 75],
+                    backgroundColor: 'rgba(66, 184, 131, 0.2)',
+                    borderColor: '#42b883',
+                    pointBackgroundColor: '#00a896',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: '#00a896'
+                }]
+            },
+            options: {
+                scales: {
+                    r: {
+                        angleLines: { color: '#1a2b2e' },
+                        grid: { color: '#1a2b2e' },
+                        pointLabels: { color: '#c3e0e5' },
+                        ticks: {
+                            backdropColor: 'transparent',
+                            color: '#e2e8f0',
+                            stepSize: 20
+                        }
+                    }
+                },
+                responsive: true,
+                plugins: {
+                    legend: {
+                        labels: { color: '#86e2d5' }
+                    }
+                }
+            }
+        });
+    </script>
+    <div class="assistant-wrapper" onclick="toggleAssistantChat()">
+        <div class="assistant-avatar">
+            <img src="images/bot.png" alt="Assistant Avatar" />
+        </div>
+        <div class="bot-bubble">Hi, need any help?</div>
+    </div>
+    <div class="assistant-chat" id="assistantChat">
+        <div class="chat-header">Ask Priya</div>
+        <div class="chat-body" id="assistantLog">
+            <div class="bot-msg">Hello! I'm your assistant. How can I help? 😊</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="assistantInput" placeholder="Ask me..." onkeydown="if(event.key==='Enter'){sendAssistantChat()}" />
+            <button onclick="sendAssistantChat()">➤</button>
+        </div>
+    </div>
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content" id="modalContent">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css" />
+    <script>
+        GitHubCalendar("#github-calendar", "priyasinghranjan", {
+            responsive: true,
+            tooltips: true
+        });
+    </script>
+    <div class="modal-overlay" id="kaggleModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeKaggleModal()">&times;</span>
+            <h3 id="kaggleModalTitle">Project Title</h3>
+            <p id="kaggleModalDesc">Project description</p>
+            <a id="kaggleModalLink" href="#" target="_blank">View on Kaggle →</a>
+        </div>
+    </div>
+    <script>
+        function openKaggleModal(project) {
+            const modal = document.getElementById("kaggleModal");
+            const title = document.getElementById("kaggleModalTitle");
+            const desc = document.getElementById("kaggleModalDesc");
+            const link = document.getElementById("kaggleModalLink");
+            if (project === "pneumonia") {
+                title.textContent = "Pneumonia Detection Dataset";
+                desc.textContent = "My work on preparing and analyzing the chest X-ray dataset for pneumonia detection using TensorFlow.";
+                link.href = "https://www.kaggle.com/priyasingh/pneumonia-detection";
+            } else if (project === "car-price") {
+                title.textContent = "Car Price Prediction Notebook";
+                desc.textContent = "A detailed notebook on how I built a car price prediction model using Scikit-learn and Pandas.";
+                link.href = "https://www.kaggle.com/priyasingh/car-price-prediction";
+            } else if (project === "sentiment") {
+                title.textContent = "Sentiment Analysis with NLP";
+                desc.textContent = "My notebook and dataset for a sentiment analysis project using NLP techniques like TF-IDF and Logistic Regression.";
+                link.href = "https://www.kaggle.com/priyasingh/sentiment-analysis";
+            }
+            modal.style.display = "flex";
+        }
+        function closeKaggleModal() {
+            document.getElementById("kaggleModal").style.display = "none";
+        }
+        window.addEventListener("click", (e) => {
+            const modal = document.getElementById("kaggleModal");
+            if (e.target === modal) modal.style.display = "none";
+        });
+    </script>
+    <script>
+        window.addEventListener('load', () => { setTimeout(() => { const splash = document.getElementById('splash');
+            splash.style.display = 'none'; }, 2600);
+        });
+    </script>
+    <script>
+        function toggleNav() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
+    <audio id="botGreeting" src="/static/sounds/assistant-greeting.mp3" preload="auto"></audio>
+    <script>
+        window.addEventListener('load', () => {
+            document.getElementById('botGreeting').play().catch(() => {});
+        });
+    </script>
+    <script>
+        window.addEventListener("DOMContentLoaded", () => {
+            setTimeout(() => {
+                document.querySelector(".bot-bubble").style.opacity = "1";
+            }, 3000);
+        });
+    </script>
+    <script>
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, {
+            root: document.querySelector('.timeline-scroll'),
+            threshold: 0.2
+        });
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            observer.observe(item);
+        });
+    </script>
+    <script>
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("form-status");
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const data = new FormData(form);
+            const response = await fetch(form.action, {
+                method: "POST",
+                body: data,
+                headers: {
+                    Accept: "application/json",
+                },
+            });
+            if (response.ok) {
+                status.innerHTML = "✅ Message sent successfully!";
+                form.reset();
+            } else {
+                status.innerHTML = "❌ There was a problem. Please try again.";
+            }
+            status.classList.add("show");
+            setTimeout(() => status.classList.remove("show"), 4000);
+        });
+    </script>
+</body>
+</html>

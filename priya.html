@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priya - Coming Soon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body, html {
+            height: 100%;
+            font-family: 'Poppins', sans-serif;
+            background: #0d1b1d;
+            color: #c3e0e5;
+            overflow: hidden;
+        }
+        .container {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            position: relative;
+            z-index: 1;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            color: #42b883;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 10px #42b883;
+        }
+        .typing {
+            font-size: 1.25rem;
+            color: #86e2d5;
+            min-height: 30px;
+        }
+        .background-blobs {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        .blob {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            filter: blur(120px);
+            opacity: 0.4;
+            animation: float 25s ease-in-out infinite;
+        }
+        .blob1 {
+            top: 10%;
+            left: 15%;
+            background: radial-gradient(circle at center, #42b883, transparent);
+            animation-delay: 0s;
+        }
+        .blob2 {
+            top: 60%;
+            left: 70%;
+            background: radial-gradient(circle at center, #00a896, transparent);
+            animation-delay: 5s;
+        }
+        .blob3 {
+            top: 40%;
+            left: 30%;
+            background: radial-gradient(circle at center, #86e2d5, transparent);
+            animation-delay: 10s;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            50% { transform: translateY(-50px) translateX(30px); }
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+        .hint {
+            font-size: 0.9rem;
+            margin-top: 1rem;
+            color: #c3e0e5;
+            animation: blink 1.5s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👋 Hello, I'm Priya</h1>
+        <p class="typing"></p>
+        <p class="hint">Stay tuned — awesome content is on the way!</p>
+    </div>
+    <div class="background-blobs">
+        <div class="blob blob1"></div>
+        <div class="blob blob2"></div>
+        <div class="blob blob3"></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        new Typed(".typing", {
+            strings: [
+                "Content will be available soon...",
+                "Portfolio in progress 🚀",
+                "Building something amazing!",
+                "Stay curious, stay connected 🌐"
+            ],
+            typeSpeed: 60,
+            backSpeed: 40,
+            loop: true
+        });
+    </script>
+</body>
+</html>
